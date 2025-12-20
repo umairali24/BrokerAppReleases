@@ -1,5 +1,5 @@
 {
     "version": "1.0.4",
-    "url": "https://github.com/umairali24/BrokerAppReleases/raw/main/app-debug.apk",
+    "url": "https://raw.githubusercontent.com/umairali24/BrokerAppReleases/main/app-debug.apk",
     "notes": "Critical security fix: Prevented trial reset exploit via backup restore."
 }
