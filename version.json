@@ -1,5 +1,5 @@
 {
-    "version": "1.0.3",
+    "version": "1.0.4",
     "url": "https://github.com/umairali24/BrokerAppReleases/raw/main/app-debug.apk",
-    "notes": "Latest update with remote updater feature."
+    "notes": "Critical security fix: Prevented trial reset exploit via backup restore."
 }
